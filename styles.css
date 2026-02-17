@@ -1,0 +1,208 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, sans-serif;
+}
+
+body{
+background:#070b18;
+color:white;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:url("Sin\ título.png") center/cover no-repeat;
+position:relative;
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+padding:40px;
+}
+
+.overlay{
+position:absolute;
+inset:0;
+background:radial-gradient(circle at left,rgba(255,0,120,.3),transparent 40%),
+           radial-gradient(circle at right,rgba(0,180,255,.3),transparent 40%),
+           rgba(5,8,20,.85);
+}
+
+.nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:relative;
+z-index:2;
+}
+
+.nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+opacity:.9;
+}
+
+.logo span{
+color:#ff7a18;
+}
+
+.hero-content{
+max-width:750px;
+position:relative;
+z-index:2;
+margin-top:60px;
+}
+
+.hero h1{
+font-size:3.2rem;
+line-height:1.2;
+margin-bottom:15px;
+}
+
+.hero p{
+opacity:.8;
+}
+
+.search{
+display:flex;
+margin-top:25px;
+background:white;
+border-radius:40px;
+overflow:hidden;
+max-width:420px;
+}
+
+.search input{
+flex:1;
+border:none;
+padding:16px;
+outline:none;
+}
+
+.search button{
+background:#ff7a18;
+border:none;
+padding:0 20px;
+color:white;
+font-size:18px;
+cursor:pointer;
+}
+
+
+/* PRODUCTOS */
+
+.productos{
+padding:100px 40px;
+text-align:center;
+background:linear-gradient(#070b18,#0a0f25);
+}
+
+.productos h2{
+font-size:2.4rem;
+margin-bottom:50px;
+}
+
+.cards{
+display:flex;
+gap:35px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.card{
+background:linear-gradient(180deg,#111630,#0b1025);
+padding:20px;
+border-radius:18px;
+width:240px;
+position:relative;
+transition:.3s;
+box-shadow:0 0 0 transparent;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 40px rgba(0,180,255,.25);
+}
+
+.card img{
+width:100%;
+border-radius:12px;
+margin-bottom:10px;
+}
+
+.stars{
+color:#ffae00;
+margin:6px 0;
+}
+
+.card p{
+margin:10px 0;
+font-weight:bold;
+}
+
+.card button{
+position:absolute;
+right:15px;
+bottom:15px;
+width:38px;
+height:38px;
+border:none;
+border-radius:50%;
+background:#ff7a18;
+color:white;
+font-size:20px;
+cursor:pointer;
+}
+
+
+/* EXPERIENCIA */
+
+.experiencia{
+display:flex;
+gap:50px;
+align-items:center;
+padding:120px 60px;
+background:radial-gradient(circle at left,rgba(0,200,255,.1),transparent 60%),
+           #070b18;
+flex-wrap:wrap;
+}
+
+.exp-img{
+flex:1;
+min-height:300px;
+background:url("https://images.unsplash.com/photo-1616587896595-4e4b54c6f3ce") center/cover;
+border-radius:18px;
+}
+
+.exp-text{
+flex:1;
+}
+
+.exp-text span{
+color:#ff7a18;
+font-size:.9rem;
+letter-spacing:2px;
+}
+
+.exp-text h2{
+font-size:2.3rem;
+margin:15px 0;
+}
+
+.exp-text p{
+opacity:.75;
+line-height:1.6;
+}
+
+
+/* FOOTER */
+
+footer{
+padding:35px;
+text-align:center;
+background:#050814;
+opacity:.7;
+}
